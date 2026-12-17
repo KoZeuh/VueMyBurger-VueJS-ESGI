@@ -43,6 +43,18 @@
   <summary><strong>➡️ View</strong></summary>
   <br/>
   <img src="previews/home.png" width="280" target="_blank"/>
+  <img src="previews/menu.png" width="280" target="_blank"/>
+  <img src="previews/menu-02.png" width="280" target="_blank"/>
+  <img src="previews/login.png" width="280" target="_blank"/>
+  <img src="previews/about.png" width="280" target="_blank"/>
+  <img src="previews/contact.png" width="280" target="_blank"/>
+  <img src="previews/signup.png" width="280" target="_blank"/>
+  <img src="previews/page-not-found.png" width="280" target="_blank"/>
+  <img src="previews/custom-burger.png" width="280" target="_blank"/>
+  <img src="previews/cart.png" width="280" target="_blank"/>
+  <img src="previews/order-summary.png" width="280" target="_blank"/>
+  <img src="previews/order-confirm.png" width="280" target="_blank"/>
+  <img src="previews/order-history.png" width="280" target="_blank"/>
 </details>
 
 ## Feedback
